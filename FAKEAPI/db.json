@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "",
+      "firstName": "",
+      "lastName": "",
+      "email": "",
+      "password": "",
+      "role": [
+        "admin",
+        "employee"
+      ]
+    },
+    {
+      "id": "bc4d",
+      "firstName": "angg",
+      "lastName": "alli",
+      "email": "nn@gmail.com",
+      "password": "123456",
+      "role": [
+        "admin",
+        "employee"
+      ]
+    },
+    {
+      "id": "4c0e",
+      "firstName": "Angie",
+      "lastName": "alli",
+      "email": "nn@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "73f5",
+      "name": "engy",
+      "department": "accontant",
+      "subject": "hardware",
+      "description": "we need IT",
+      "phone": "1224288118",
+      "priority": "high",
+      "status": "in-progress",
+      "createdAt": "2025-08-22T12:05:09.256Z",
+      "messages": [
+        {
+          "text": "وةة",
+          "time": "8/22/2025, 4:07:41 PM",
+          "sender": "admin"
+        },
+        {
+          "text": "gtjg",
+          "time": "8/29/2025, 6:56:10 PM",
+          "sender": "admin"
+        }
+      ]
+    },
+    {
+      "id": "8ece",
+      "name": "engy",
+      "department": "accontant",
+      "subject": "hardware",
+      "description": "send det",
+      "phone": "1224288118",
+      "priority": "medium",
+      "status": "in-progress",
+      "createdAt": "2025-08-22T13:00:14.432Z",
+      "messages": [
+        {
+          "text": "وبعدين ",
+          "time": "8/22/2025, 4:05:40 PM",
+          "sender": "admin"
+        }
+      ]
+    },
+    {
+      "id": "d795",
+      "name": "engy",
+      "department": "sales ",
+      "subject": "hardware",
+      "description": "4445",
+      "phone": "1224288118",
+      "priority": "high",
+      "status": "in-progress",
+      "createdAt": "2025-08-22T13:08:12.206Z",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "4445"
+        },
+        {
+          "text": "اوكي",
+          "time": "8/22/2025, 4:08:32 PM",
+          "sender": "admin"
+        }
+      ]
+    },
+    {
+      "id": "9686",
+      "name": "engy",
+      "department": "sales ",
+      "subject": "hardware",
+      "description": "our system is down",
+      "phone": "1098259164",
+      "priority": "high",
+      "status": "in-progress",
+      "createdAt": "2025-09-19T11:52:26.519Z",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "our system is down"
+        },
+        {
+          "text": "tell me about\n",
+          "time": "9/19/2025, 2:53:06 PM",
+          "sender": "admin"
+        }
+      ]
+    }
+  ]
+}
